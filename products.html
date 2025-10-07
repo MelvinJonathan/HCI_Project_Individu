@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vkellogg's Cereal Company - Products</title>
+    <link rel="stylesheet" href="products.css">
+    <script src="products.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Vkellogg's Cereal Company</h1>
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="products">
+            <h2 class="products">Our Products</h2>
+        <div class="product-buttons">
+            <button onclick="showAdultsProducts()">For Adults</button>
+            <button onclick="showKidsProducts()">For Kids</button>
+        </div>
+
+        <div id="adults-products" class="product-list">
+            <h3>For Adults</h3>
+            <div class="product-item">
+                <img src="asset/Products/Bear Naked.png" alt="Adult Product 1">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Corn Flakes.png" alt="Adult Product 2">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Frosted Bran.png" alt="Adult Product 3">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Special K.png" alt="Adult Product 4">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Smart Start.png" alt="Adult Product 5">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Mueslix.png" alt="Adult Product 6">
+            </div>
+        </div>
+        <div id="kids-products" class="product-list" style="display:none;">
+            <h3>For Kids</h3>
+            <div class="product-item">
+                <img src="asset/Products/Frosted Flakes.png" alt="Kids Product 1">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Froot Loops.png" alt="Kids Product 2">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Krave.png" alt="Kids Product 3">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Corn Pops.png" alt="Kids Product 4">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Apple Jacks.png" alt="Kids Product 5">
+            </div>
+            <div class="product-item">
+                <img src="asset/Products/Rice Krispies.png" alt="Kids Product 6">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="asset/About us/logo_vkellogg_s-removebg-preview.png" alt="Vkellogg's Logo">
+            </div>
+            <div class="footer-links"></div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com" target="_blank"><img src="asset/Support/logo ig.png" alt="Instagram"></a>
+                <a href="https://www.facebook.com" target="_blank"><img src="asset/Support/logo fb.png" alt="Facebook"></a>
+                <a href="https://www.tiktok.com" target="_blank"><img src="asset/Support/logo tiktok.png" alt="YouTube"></a>
+            </div>
+            <div class="footer-contact">
+                <p>Email: <a href="mailto:vkelloggs123@gmail.com">vkelloggs123@gmail.com</a></p>
+                <p>Phone: <a href="tel:+62 1350-1275-8794">+62 1350-1275-8794</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Vkellogg's Cereal Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
